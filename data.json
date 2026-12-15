@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T00:51:58Z",
+ "updated": "2026-12-15T06:34:10Z",
  "status": {
-  "es": "kept previous (<urlopen error [Errno 101] Network is unreachable>)",
+  "es": "ok",
   "en": "ok"
  },
  "es": [
@@ -50,7 +50,7 @@
    "schedule_en": "Tue, Wed, Thu, Sat and Sun 6:00 pm",
    "format": "in-person",
    "approx": false,
-   "pin_source": "aacolombia.org"
+   "pin_source": "google place (Sede Social Manila)"
   },
   {
    "id": "es-28293",
@@ -95,7 +95,7 @@
    "schedule_en": "Mon, Wed and Fri 9:00 am–12:00 noon",
    "format": "in-person",
    "approx": false,
-   "pin_source": "aacolombia.org"
+   "pin_source": "google place (Parroquia Fátima)"
   },
   {
    "id": "es-28109",
@@ -143,7 +143,7 @@
    "schedule_en": "Mon to Sat 7:00 pm",
    "format": "in-person",
    "approx": false,
-   "pin_source": "aacolombia.org"
+   "pin_source": "google geocoder"
   },
   {
    "id": "es-27786",
@@ -3568,7 +3568,7 @@
    "schedule_en": "Mon to Sat 12:15 pm (in person) · Thu and Sat 7:00 am (online)",
    "format": "hybrid",
    "approx": false,
-   "pin_source": "aacolombia.org"
+   "pin_source": "google geocoder (official pin was 7981 m off)"
   },
   {
    "id": "es-27520",
@@ -4162,7 +4162,7 @@
    "schedule_en": "Tue to Thu 12:30 pm",
    "format": "in-person",
    "approx": false,
-   "pin_source": "aacolombia.org"
+   "pin_source": "google geocoder (official pin was 314 m off)"
   },
   {
    "id": "es-27502",
@@ -4508,7 +4508,7 @@
    "schedule_en": "Every day 7:30 pm",
    "format": "in-person",
    "approx": false,
-   "pin_source": "aacolombia.org"
+   "pin_source": "google geocoder (official pin was 1288 m off)"
   },
   {
    "id": "es-27496",
@@ -4751,7 +4751,7 @@
    "schedule_en": "Mon, Wed and Fri 7:00 pm · Sun 8:00 am (Oración y Meditación)",
    "format": "in-person",
    "approx": false,
-   "pin_source": "aacolombia.org"
+   "pin_source": "google geocoder (official pin was 10107 m off)"
   },
   {
    "id": "es-27491",
@@ -6065,7 +6065,7 @@
    "schedule_en": "Mon to Fri 5:00 pm · Sat 4:00 pm",
    "format": "in-person",
    "approx": false,
-   "pin_source": "aacolombia.org"
+   "pin_source": "google geocoder (official pin was 776 m off)"
   },
   {
    "id": "es-27461",
